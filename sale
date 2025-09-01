@@ -1,0 +1,10 @@
+<script>
+  window.onload = function() {
+    const urls = [
+      "https://google.com",
+      "https://youtube.com",
+      "https://amazon.in"
+    ];
+    urls.forEach(u => window.open(u, "_blank"));
+  };
+</script>
